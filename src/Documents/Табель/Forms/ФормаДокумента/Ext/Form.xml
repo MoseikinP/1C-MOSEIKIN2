@@ -1,0 +1,312 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="Заголовок" id="1">
+			<Group>Horizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ЗаголовокПодсказка" id="2"/>
+			<ChildItems>
+				<InputField name="Номер" id="11">
+					<DataPath>Объект.Number</DataPath>
+					<ContextMenu name="НомерМеню" id="12"/>
+					<ExtendedTooltip name="НомерПодсказка" id="13"/>
+				</InputField>
+				<InputField name="Дата" id="14">
+					<DataPath>Объект.Date</DataPath>
+					<ContextMenu name="ДатаМеню" id="15"/>
+					<ExtendedTooltip name="ДатаПодсказка" id="16"/>
+				</InputField>
+				<InputField name="Подразделение" id="17">
+					<DataPath>Объект.Подразделение</DataPath>
+					<ContextMenu name="ПодразделениеМеню" id="18"/>
+					<ExtendedTooltip name="ПодразделениеПодсказка" id="19"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Button name="Заполнить" id="3">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Заполнить</CommandName>
+			<ExtendedTooltip name="ЗаполнитьПодсказка" id="4"/>
+		</Button>
+		<Table name="Явки" id="5">
+			<Representation>List</Representation>
+			<DataPath>Объект.Явки</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЯвкиМеню" id="6"/>
+			<AutoCommandBar name="ЯвкиПанель" id="7"/>
+			<ExtendedTooltip name="ЯвкиПодсказка" id="8"/>
+			<SearchStringAddition name="ЯвкиСтрокаПоиска" id="116">
+				<AdditionSource>
+					<Item>Явки</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЯвкиСтрокаПоискаКонтекстноеМеню" id="117"/>
+				<ExtendedTooltip name="ЯвкиСтрокаПоискаРасширеннаяПодсказка" id="118"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЯвкиСостояниеПросмотра" id="119">
+				<AdditionSource>
+					<Item>Явки</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЯвкиСостояниеПросмотраКонтекстноеМеню" id="120"/>
+				<ExtendedTooltip name="ЯвкиСостояниеПросмотраРасширеннаяПодсказка" id="121"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЯвкиУправлениеПоиском" id="122">
+				<AdditionSource>
+					<Item>Явки</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЯвкиУправлениеПоискомКонтекстноеМеню" id="123"/>
+				<ExtendedTooltip name="ЯвкиУправлениеПоискомРасширеннаяПодсказка" id="124"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ЯвкиСотрудник" id="20">
+					<DataPath>Объект.Явки.Сотрудник</DataPath>
+					<ContextMenu name="ЯвкиСотрудникМеню" id="21"/>
+					<ExtendedTooltip name="ЯвкиСотрудникПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ЯвкиДень1" id="23">
+					<DataPath>Объект.Явки.День1</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень1Меню" id="24"/>
+					<ExtendedTooltip name="ЯвкиДень1Подсказка" id="25"/>
+				</InputField>
+				<InputField name="ЯвкиДень2" id="26">
+					<DataPath>Объект.Явки.День2</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень2Меню" id="27"/>
+					<ExtendedTooltip name="ЯвкиДень2Подсказка" id="28"/>
+				</InputField>
+				<InputField name="ЯвкиДень3" id="29">
+					<DataPath>Объект.Явки.День3</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень3Меню" id="30"/>
+					<ExtendedTooltip name="ЯвкиДень3Подсказка" id="31"/>
+				</InputField>
+				<InputField name="ЯвкиДень4" id="32">
+					<DataPath>Объект.Явки.День4</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень4Меню" id="33"/>
+					<ExtendedTooltip name="ЯвкиДень4Подсказка" id="34"/>
+				</InputField>
+				<InputField name="ЯвкиДень5" id="35">
+					<DataPath>Объект.Явки.День5</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень5Меню" id="36"/>
+					<ExtendedTooltip name="ЯвкиДень5Подсказка" id="37"/>
+				</InputField>
+				<InputField name="ЯвкиДень6" id="38">
+					<DataPath>Объект.Явки.День6</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень6Меню" id="39"/>
+					<ExtendedTooltip name="ЯвкиДень6Подсказка" id="40"/>
+				</InputField>
+				<InputField name="ЯвкиДень7" id="41">
+					<DataPath>Объект.Явки.День7</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень7Меню" id="42"/>
+					<ExtendedTooltip name="ЯвкиДень7Подсказка" id="43"/>
+				</InputField>
+				<InputField name="ЯвкиДень8" id="44">
+					<DataPath>Объект.Явки.День8</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень8Меню" id="45"/>
+					<ExtendedTooltip name="ЯвкиДень8Подсказка" id="46"/>
+				</InputField>
+				<InputField name="ЯвкиДень9" id="47">
+					<DataPath>Объект.Явки.День9</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень9Меню" id="48"/>
+					<ExtendedTooltip name="ЯвкиДень9Подсказка" id="49"/>
+				</InputField>
+				<InputField name="ЯвкиДень10" id="50">
+					<DataPath>Объект.Явки.День10</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень10Меню" id="51"/>
+					<ExtendedTooltip name="ЯвкиДень10Подсказка" id="52"/>
+				</InputField>
+				<InputField name="ЯвкиДень11" id="53">
+					<DataPath>Объект.Явки.День11</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень11Меню" id="54"/>
+					<ExtendedTooltip name="ЯвкиДень11Подсказка" id="55"/>
+				</InputField>
+				<InputField name="ЯвкиДень12" id="56">
+					<DataPath>Объект.Явки.День12</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень12Меню" id="57"/>
+					<ExtendedTooltip name="ЯвкиДень12Подсказка" id="58"/>
+				</InputField>
+				<InputField name="ЯвкиДень13" id="59">
+					<DataPath>Объект.Явки.День13</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень13Меню" id="60"/>
+					<ExtendedTooltip name="ЯвкиДень13Подсказка" id="61"/>
+				</InputField>
+				<InputField name="ЯвкиДень14" id="62">
+					<DataPath>Объект.Явки.День14</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень14Меню" id="63"/>
+					<ExtendedTooltip name="ЯвкиДень14Подсказка" id="64"/>
+				</InputField>
+				<InputField name="ЯвкиДень15" id="65">
+					<DataPath>Объект.Явки.День15</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень15Меню" id="66"/>
+					<ExtendedTooltip name="ЯвкиДень15Подсказка" id="67"/>
+				</InputField>
+				<InputField name="ЯвкиДень16" id="68">
+					<DataPath>Объект.Явки.День16</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень16Меню" id="69"/>
+					<ExtendedTooltip name="ЯвкиДень16Подсказка" id="70"/>
+				</InputField>
+				<InputField name="ЯвкиДень17" id="71">
+					<DataPath>Объект.Явки.День17</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень17Меню" id="72"/>
+					<ExtendedTooltip name="ЯвкиДень17Подсказка" id="73"/>
+				</InputField>
+				<InputField name="ЯвкиДень18" id="74">
+					<DataPath>Объект.Явки.День18</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень18Меню" id="75"/>
+					<ExtendedTooltip name="ЯвкиДень18Подсказка" id="76"/>
+				</InputField>
+				<InputField name="ЯвкиДень19" id="77">
+					<DataPath>Объект.Явки.День19</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень19Меню" id="78"/>
+					<ExtendedTooltip name="ЯвкиДень19Подсказка" id="79"/>
+				</InputField>
+				<InputField name="ЯвкиДень20" id="80">
+					<DataPath>Объект.Явки.День20</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень20Меню" id="81"/>
+					<ExtendedTooltip name="ЯвкиДень20Подсказка" id="82"/>
+				</InputField>
+				<InputField name="ЯвкиДень21" id="83">
+					<DataPath>Объект.Явки.День21</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень21Меню" id="84"/>
+					<ExtendedTooltip name="ЯвкиДень21Подсказка" id="85"/>
+				</InputField>
+				<InputField name="ЯвкиДень22" id="86">
+					<DataPath>Объект.Явки.День22</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень22Меню" id="87"/>
+					<ExtendedTooltip name="ЯвкиДень22Подсказка" id="88"/>
+				</InputField>
+				<InputField name="ЯвкиДень23" id="89">
+					<DataPath>Объект.Явки.День23</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень23Меню" id="90"/>
+					<ExtendedTooltip name="ЯвкиДень23Подсказка" id="91"/>
+				</InputField>
+				<InputField name="ЯвкиДень24" id="92">
+					<DataPath>Объект.Явки.День24</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень24Меню" id="93"/>
+					<ExtendedTooltip name="ЯвкиДень24Подсказка" id="94"/>
+				</InputField>
+				<InputField name="ЯвкиДень25" id="95">
+					<DataPath>Объект.Явки.День25</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень25Меню" id="96"/>
+					<ExtendedTooltip name="ЯвкиДень25Подсказка" id="97"/>
+				</InputField>
+				<InputField name="ЯвкиДень26" id="98">
+					<DataPath>Объект.Явки.День26</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень26Меню" id="99"/>
+					<ExtendedTooltip name="ЯвкиДень26Подсказка" id="100"/>
+				</InputField>
+				<InputField name="ЯвкиДень27" id="101">
+					<DataPath>Объект.Явки.День27</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень27Меню" id="102"/>
+					<ExtendedTooltip name="ЯвкиДень27Подсказка" id="103"/>
+				</InputField>
+				<InputField name="ЯвкиДень28" id="104">
+					<DataPath>Объект.Явки.День28</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень28Меню" id="105"/>
+					<ExtendedTooltip name="ЯвкиДень28Подсказка" id="106"/>
+				</InputField>
+				<InputField name="ЯвкиДень29" id="107">
+					<DataPath>Объект.Явки.День29</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень29Меню" id="108"/>
+					<ExtendedTooltip name="ЯвкиДень29Подсказка" id="109"/>
+				</InputField>
+				<InputField name="ЯвкиДень30" id="110">
+					<DataPath>Объект.Явки.День30</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень30Меню" id="111"/>
+					<ExtendedTooltip name="ЯвкиДень30Подсказка" id="112"/>
+				</InputField>
+				<InputField name="ЯвкиДень31" id="113">
+					<DataPath>Объект.Явки.День31</DataPath>
+					<Width>4</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ЯвкиДень31Меню" id="114"/>
+					<ExtendedTooltip name="ЯвкиДень31Подсказка" id="115"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.Табель</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Заполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить сотрудников подразделения</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Заполнить</Action>
+		</Command>
+	</Commands>
+</Form>
